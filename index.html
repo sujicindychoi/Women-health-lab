@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여성건강 한의학 연구실</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 해외 대학 교수 연구실 홈페이지 — 꾸밈 없이 정보 위주
+   IDEA: 학과 사이트의 교수 개인 페이지. 왼쪽 고정 사이드바, 오른쪽 본문
+   PICTURE: 사이드바의 이름과 사진 자리, 본문은 글과 목록
+   COLOUR and TYPE: 흰 바탕 검정 글씨, 링크만 짙은 파랑 / 본문 Noto Serif KR, 메뉴 Noto Sans KR
+   LAYOUT: 220px 사이드바 + 680px 본문, 좁은 화면에서는 사이드바가 위로 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#1a1a1a,#e8e8e8);--soft:light-dark(#555,#aaa);--link:light-dark(#1a4f8b,#8ab4f8);--rule:light-dark(#ddd,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 'Noto Serif KR',Georgia,serif;overflow-x:clip;word-break:keep-all}
+a{color:var(--link);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:48px max(5vw,16px) 64px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px}
+aside{position:sticky;top:32px;align-self:start;font-family:'Noto Sans KR',sans-serif;font-size:14.5px}
+.ph{display:block;width:160px;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--rule);margin-bottom:16px}
+aside .nm{font-family:'Noto Serif KR',serif;font-size:24px;font-weight:700;line-height:1.3}
+aside .en{color:var(--soft);margin:2px 0 14px}
+aside nav{display:flex;flex-direction:column;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 0;margin-bottom:14px}
+aside nav a{color:var(--ink);text-decoration:none;padding:5px 0}
+aside nav a:hover{color:var(--link);text-decoration:underline}
+aside .ct{color:var(--soft);line-height:1.6}
+main h1{font-size:26px;margin:0 0 4px;line-height:1.3}
+main .aff{color:var(--soft);font-size:15px;margin:0 0 24px}
+main h2{font-size:20px;margin:44px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule);line-height:1.3}
+main p{margin:0 0 14px}
+.ra{margin:0;padding-left:1.2em}
+.ra li{margin:0 0 10px}
+.ra b{font-weight:700}
+.ra span{color:var(--soft)}
+ol.pubs{margin:0;padding-left:1.8em;font-size:15.5px}
+ol.pubs li{margin:0 0 12px;padding-left:4px}
+.yr{font-family:'Noto Sans KR',sans-serif;font-size:14px;font-weight:700;margin:20px 0 8px;color:var(--soft)}
+.role{color:var(--soft);font-size:13.5px}
+.bio{margin:0;padding-left:1.2em}.bio li{margin:0 0 6px}
+.prev{font-family:'Noto Sans KR',sans-serif;font-size:13px;color:var(--soft);border:1px dashed var(--rule);padding:8px 12px;margin-bottom:28px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr;gap:28px;padding-top:28px}aside{position:static}.ph{width:120px}aside nav{flex-direction:row;flex-wrap:wrap;gap:0 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+  <img class="ph" src="data:image/jpeg;base64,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" alt="최수지 교수 사진">
+  <div class="nm">최수지</div>
+  <div class="en">Su-Ji Choi, KMD, PhD</div>
+  <nav aria-label="메뉴"><a href="#about">About</a><a href="#research">Research</a><a href="#pubs">Publications</a><a href="#bio">Bio</a><a href="#join">Join us</a></nav>
+  <div class="ct">한방부인과교실<br>동의대학교 한의과대학<br>부산<br><br>cindy5333@deu.ac.kr<br><a href="https://orcid.org/0000-0002-6068-5270">ORCID</a></div>
+</aside>
+<main>
+  <h1>여성건강 한의학 연구실</h1>
+  <p class="aff">Women's Health Korean Medicine Lab · Dong-eui University</p>
+
+  <h2 id="about">About</h2>
+  <p>우리 연구실은 사춘기부터 폐경 이후까지 여성의 생애 각 시기에 생기는 불편함을 한의학으로 어떻게 덜 수 있는지, 그리고 그 효과를 어떻게 정확하게 확인할 수 있는지를 연구합니다. 진료실에서 생긴 질문을 임상시험, 코호트 연구, 체계적문헌고찰, 진료지침 개발로 이어갑니다.</p>
+
+  <h2 id="research">Research</h2>
+  <ul class="ra" id="ra"></ul>
+
+  <h2 id="pubs">Selected Publications</h2>
+  <div id="pl"></div>
+
+  <h2 id="bio">Bio</h2>
+  <ul class="bio">
+    <li>동의대학교 한의과대학 조교수</li>
+    <li>동의대학교 부속 부산한방병원 한방부인과 진료과장</li>
+    <li>한방부인과 전문의 · 동국대학교 한의학 박사</li>
+    <li>대한한방부인과학회 학술이사 · 편집위원</li>
+    <li>부산광역시한의사회 학술이사</li>
+    <li>한의표준임상진료지침 집필진 (여성난임 · 산후풍 · 갱년기장애)</li>
+  </ul>
+
+  <h2 id="join">Join us</h2>
+  <p>연구 경험이 없어도 괜찮습니다. 진료실에서 생긴 궁금증을 함께 연구로 풀어 갑니다. 첫 논문까지 한 단계씩 같이 갑니다.</p>
+  <p>여성 건강, 임상연구, 데이터 분석에 관심 있는 사람, 한방부인과 대학원 진학을 생각하는 학생, 한의과대학 학부생(학년 무관)을 찾습니다. </p>
+  <p>연구실 참여에 관심 있는 학생은 간단한 자기소개(학년·전공)와 관심 있는 연구 주제, 지원 동기를 적어 이메일(<b>cindy5333@deu.ac.kr</b>)로 보내 주세요. 메일 제목은 [연구실 참여 문의] 이름으로 해 주시면 됩니다. 궁금한 점은 언제든 문의해 주세요.</p>
+  <p class="role">진료 예약·상담은 <a href="https://www.demc.kr/hb/main/">동의대학교 부속 한방병원 홈페이지</a>를 이용해 주세요.</p>
+</main>
+</div>
+<script>
+{
+const stages=[
+ {k:'初',n:'사춘기',age:'8–15세',q:'우리 아이, 사춘기가 너무 빠르진 않을까요?',p:'성조숙증과 초경 전후의 변화를 살핍니다.',t:['성조숙증','초경']},
+ {k:'經',n:'월경',age:'10대–40대',q:'생리통, 참는 것만이 답일까요?',p:'심한 생리통과 그 원인이 되는 자궁 질환을 연구합니다.',t:['생리통','자궁선근증','자궁내막증','월경전증후군']},
+ {k:'帶',n:'대하·골반통',age:'전 연령',q:'오래가는 아랫배와 회음부 통증, 왜 그럴까요?',p:'반복되는 질염, 만성 골반통과 회음부 통증을 다룹니다.',t:['질염','만성 골반통','회음부 통증']},
+ {k:'胎',n:'임신',age:'20대–40대',q:'임신을 준비하는 몸, 어떻게 돌볼까요?',p:'임신 준비 과정의 한의 치료와 마음 건강, 입덧을 연구합니다.',t:['임신 준비','난임 스트레스','입덧']},
+ {k:'産',n:'출산 후',age:'출산 후',q:'출산 뒤 시리고 아픈 몸, 산후풍일까요?',p:'산후풍을 정확히 진단하는 기준과 산후 회복을 연구합니다.',t:['산후풍','산후 회복','냉증']},
+ {k:'更',n:'갱년기',age:'40대 후반–50대',q:'갱년기 증상, 무엇이 가장 힘들까요?',p:'화끈거림, 땀, 불면, 우울감이 어떻게 함께 나타나는지 살핍니다.',t:['열감·땀','불면','디지털 건강관리']},
+ {k:'老',n:'폐경 이후',age:'폐경 이후',q:'자꾸 화장실이 급하고 건조한 것, 나이 탓일까요?',p:'질 건조, 요실금, 과민성방광, 반복되는 방광염을 다룹니다.',t:['과민성방광','요실금','질 건조']}
+];
+const hubs=[
+ {h:'난임',b:[['다기관 코호트','한의 난임치료 효과·안전성'],['핵심결과지표 개발','델파이 전문가 합의'],['척도 개발 · 심층면담','난임 스트레스 평가'],['정책연구','심리지원 연계']]},
+ {h:'갱년기<br>증상',b:[['표준진료지침','GRADE 근거 평가'],['네트워크 분석','증상 간 연결 구조'],['체계적문헌고찰','디지털 건강관리 효과'],['임상시험','한약 무작위배정 연구']]},
+ {h:'자궁<br>질환',b:[['한의치료 효과 확인','자궁근종, 선근증, 자궁내막증'],['체계적문헌고찰','한약 치료 효과'],['약재 네트워크 분석','처방 구성 패턴']]},
+ {h:'배뇨<br>장애',b:[['무작위 임상시험','매선침 · 전침'],['전후비교 연구','폐경 후 과민성방광'],['주제범위 문헌고찰','비뇨 증상 결과지표']]},
+ {h:'수족<br>냉증',b:[['진료지침 임상연구','수족냉증 표준진료지침'],['주제범위 문헌고찰','한·일 진단 기준 비교'],['비교 고찰','한·일 임상연구']]},
+ {h:'노화',b:[['폐경 이후 건강','생식비뇨 증상'],['설문조사','중년 여성 인삼 인식'],['네트워크 약리학','산삼 성분 분석']]}
+];
+const pubs=[
+ {y:2026,s:'更',r:'Corresponding author',ref:'Cheon J, Hwang S, Won J, Choi SJ. Digital health interventions for managing menopausal symptoms: a systematic review. <i>Complement Ther Med</i>. 2026;103:103466.',url:'https://www.sciencedirect.com/science/article/pii/S0965229926001494'},
+ {y:2026,s:'帶',r:'Sole author',ref:'Choi SJ. A case report of chronic perineal pain improved by Korean medicine treatment. <i>Korean J Acupunct</i>. 2026;43:193–200.',url:'https://doi.org/10.14406/acu.2026.018'},
+ {y:2026,s:'胎',r:'Corresponding author',ref:'Lee SJ, Kim DI, Choi SJ. Development and validation of the infertility stress scale for Korean women. <i>BMC Womens Health</i>. 2026.',url:'https://doi.org/10.1186/s12905-026-04858-5'},
+ {y:2026,s:'胎',r:'Co-first & co-corresponding author',ref:'Jang D, Choi SJ. Baseline premenstrual symptom severity is associated with pregnancy during Korean medicine infertility treatment: a cohort study. <i>Sci Rep</i>. 2026. In press.',url:'https://doi.org/10.1038/s41598-026-68672-7'},
+ {y:2026,s:'更',r:'Co-first author',ref:'Choi SJ, Kang B, Kim CE, Kim DI. Network analysis of patient-reported complaints in climacteric syndrome: a single-center study. <i>Arch Gynecol Obstet</i>. 2026;313:153.'},
+ {y:2026,s:'老',r:'First & corresponding author',ref:'Choi SJ, Park JK. Thread-embedding versus manual acupuncture for overactive bladder in postmenopausal women: randomized controlled trial. <i>Int J Womens Health</i>. 2026;18:582171.'},
+ {y:2026,s:'産',r:'First author',ref:'Choi SJ, Pak S, Che S, Jin M. Diagnostic criteria and clinical characteristics of cold hypersensitivity in Korea and Japan: a scoping review. <i>J Korean Obstet Gynecol</i>. 2026;39(1):34–60.'},
+ {y:2025,s:'',r:'Co-author',ref:'Kim Y, Park J, Yoo Y, Choi SJ, Son B, Won J. A bibliometric analysis of acupotomy clinical research trends. <i>J Acupotomy</i>. 2025;9(2):93–102.'},
+ {y:2025,s:'老',r:'',ref:'Yoon HJ, Seo YE, Yang JH, Won J, Choi SJ. Digital interventions for genitourinary symptoms of menopause: a systematic review. <i>J Korean Obstet Gynecol</i>. 2025;38(4):187–203.'},
+ {y:2025,s:'胎',r:'Co-author',ref:'Kwon MJ, Park SN, Yi GY, Lee JK, Jung JJ, Choi SJ, Lee YS. Korean medicine treatment for facial palsy during pregnancy: case report. <i>Perspect Integr Med</i>. 2025;4(3):164–170.'},
+ {y:2025,s:'胎',r:'Co-author',ref:'Jung HJ, Kim DI, Choi SJ, Park JK, Lee JM. Effectiveness and safety of Korean medicine in treating female infertility: a prospective multicenter observational study. <i>Int J Womens Health</i>. 2025;17:1771–1787.'},
+ {y:2025,s:'胎',r:'First author',ref:'Choi SJ, Choi S, Kim DI. Acupuncture and herbal medicine for nausea and vomiting in pregnancy: an overview and quality assessment of systematic reviews. <i>Int J Womens Health</i>. 2025;17:1343–1361.'},
+ {y:2025,s:'老',r:'Co-first author',ref:'Noh EJ, Choi SJ, Kim DI, et al. Effectiveness and safety of electroacupuncture and manual acupuncture in postmenopausal women with overactive bladder: a multicenter, randomized, controlled, parallel clinical trial. <i>Acupunct Med</i>. 2025;43(6):316–329.',url:'https://doi.org/10.1177/09645284251399237'},
+ {y:2025,s:'産',r:'Corresponding author',ref:'Jin MH, Pak SH, Choi SJ. A comparative review of clinical studies on cold hypersensitivity in Korea and Japan. <i>J Int Korean Med</i>. 2025;46(4):844–865.'},
+ {y:2024,s:'老',r:'First author',ref:'Choi SJ, Lee H, Kim DI. Thread embedding acupuncture in postmenopausal women with overactive bladder: a prospective, single-arm, before-after study. <i>Int J Womens Health</i>. 2024;16:2287–2296.'},
+ {y:2024,s:'胎',r:'',ref:'Oh DH, Lee SM, Park HE, Lee NG, Choi SJ. Herbal medicine treatment alone for unexplained female infertility: a systematic review and meta-analysis. <i>J Korean Obstet Gynecol</i>. 2024;37(4):49–67.'},
+ {y:2024,s:'胎',r:'',ref:'Lee SJ, Choi SJ. Analyzing infertility stress and assessment tools for Korean women: in-depth interview study. <i>J Korean Obstet Gynecol</i>. 2024;37(3):63–84.'},
+ {y:2024,s:'胎',r:'First author',ref:'Choi SJ, Won J, Lee DH, Yoon HM. Retrospective analysis of outcomes in the 2023 Busan Korean medicine infertility treatment support project. <i>J Korean Med</i>. 2024;45(2):96–110.'},
+ {y:2024,s:'胎',r:'',ref:'Lee HS, Jung HJ, Choi SJ, Kim DI. Analysis of the results of the 2023 Gyeonggi-do Korean medicine infertility support project. <i>J Korean Obstet Gynecol</i>. 2024;37(4):13–30.'},
+ {y:2024,s:'胎',r:'',ref:'Bak JH, Choi SJ. A review of acupuncture treatment methods for polycystic ovary syndrome. <i>J Korean Obstet Gynecol</i>. 2024;37(2):75–108.'},
+ {y:2023,s:'胎',r:'',ref:'Lee HS, Jung HJ, Choi SJ, Kim DI. Analysis of the results of the 2022 Gyeonggi-do Korean medicine infertility support project. <i>J Korean Obstet Gynecol</i>. 2023;36(4):78–95.'},
+ {y:2023,s:'胎',r:'First author',ref:'Choi SJ, Kim DI. Utilization of traditional herbal medicine formulas for unexplained female infertility in Korea: a retrospective study. <i>BMC Complement Med Ther</i>. 2023;23:369.'},
+ {y:2023,s:'胎',r:'Corresponding author',ref:'Lee SJ, Kim DI, Choi SJ. Review of indicators and tools used to assess Korean medicine infertility treatment. <i>J Korean Obstet Gynecol</i>. 2023;36(3):173–195.'},
+ {y:2023,s:'胎',r:'',ref:'Cho SI, Kim DI, Choi SJ. Stress patterns in women with infertility: an in-depth interview study. <i>J Korean Obstet Gynecol</i>. 2023;36(2):85–100.'},
+ {y:2023,s:'胎',r:'',ref:'Lee HS, Jung HJ, Choi SJ, Kim DI. A survey on Korean medicine doctors\' recognition and treatment method for developing clinical practice guideline of nausea and vomiting of pregnancy. <i>J Korean Obstet Gynecol</i>. 2023;36(2):36–54.'},
+ {y:2023,s:'胎',r:'',ref:'Jung HJ, Choi SJ, Kim DI. A survey on general public\'s experience and perception of Korean medicine treatment for developing clinical practice guideline of nausea and vomiting of pregnancy. <i>J Korean Obstet Gynecol</i>. 2023;36(2):69–84.'},
+ {y:2023,s:'經',r:'First author',ref:'Choi SJ, Kim DI. An analysis of the current status of dysmenorrhea patients visiting Korean medicine hospital. <i>J Korean Med</i>. 2023;44(1):28–37.'}
+];
+
+document.getElementById('ra').innerHTML=hubs.map(x=>`<li><b>${x.h.replace('<br>','')}</b> <span>— ${x.b.map(b=>b[0]).join(', ')}</span></li>`).join('');
+const ys=[...new Set(pubs.map(p=>p.y))];
+let n=pubs.length;
+document.getElementById('pl').innerHTML=ys.map(y=>`<div class="yr">${y}</div><ol class="pubs" start="${n-pubs.filter(p=>p.y>y).length}" reversed>${pubs.filter(p=>p.y===y).map(p=>`<li>${p.ref.replace(/Choi SJ/g,'<b>Choi SJ</b>')}${p.r?` <span class="role">(${p.r})</span>`:''}</li>`).join('')}</ol>`).join('');
+}
+</script>
+</body>
+</html>
