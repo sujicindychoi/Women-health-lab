@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sujicindychoi.github.io/Women-health-lab/sitemap.xml
